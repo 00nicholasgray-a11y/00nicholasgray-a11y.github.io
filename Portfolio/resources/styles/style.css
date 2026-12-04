@@ -1,0 +1,402 @@
+:root{
+  --primary-color: #6f36d1;
+  --primary-family: "Tangerine";
+  --primary-transition: 50ms;
+}
+
+.tangerine-regular {
+  font-family: "Tangerine", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.tangerine-bold {
+  font-family: "Tangerine", cursive;
+  font-weight: 700;
+  font-style: normal;
+}
+.jim-nightshade-regular {
+  font-family: "Jim Nightshade", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.asimovian-regular {
+  font-family: "Asimovian", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.rye-regular {
+  font-family: "Rye", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.rubik-distressed-regular {
+  font-family: "Rubik Distressed", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+body {
+  background: #000;
+  color: #fff;
+  font-family: sans-serif;
+}
+h1 {
+  color: #341075;
+  font-size: 90px;
+  font-family: var(--primary-family), sans-serif, serif;
+  text-align: center;
+  text-shadow: 0px 4px 4px #341075;
+  transition: font-size 0.2s ease;
+}
+h3{
+  margin: 20px;
+  font-size: 95px;
+  font-family: var(--primary-family), sans-serif, serif;
+  transition: font-size 0.2s ease;
+}
+p {
+  margin: 0px 20px;
+  font-size: 30px;
+  line-height: 1.35;
+ font-family: "Jim Nightshade", sans-serif, serif;
+ transition: font-size 0.2s ease;
+}
+h4 {
+  display: inline;
+  margin: 100px;
+  position: relative;
+  float: top;
+  font-size: 30px;
+  font-family: "Asimovian", sans-serif, serif;
+  transition: font-size 0.2s ease;
+}
+table {
+  font-size: 30px;
+  font-family: "Rye", sans-serif, serif;
+  height: 50px;
+  width: 420px;
+  border: 2px solid cyan;
+  background-color: blue;
+  border-radius: 20%;
+  text-align: center;
+  padding: 250px 290px;
+  margin: 20px 25px;
+  position: relative;
+  float: left;
+  transition: background-color 0.2s ease-in-out, font-size 0.2s ease, height 0.2s ease, width 0.2s ease, padding 0.2s ease;
+}
+table:hover {
+  background-color: rgba(0, 0, 255, 0.8);
+}
+th {
+  text-decoration: underline 2px;
+}
+li {
+  font-size: 35px;
+  font-family: "Rubik Distressed", sans-serif, serif;
+  font-weight: bold;
+  display: inline;
+  justify-content: center;
+  align-items: center;
+  margin: auto auto;
+  padding: 10px 10px;
+  position: relative;
+  max-width: 600px;
+  transition: background-color 0.2s ease-in-out, font-size 0.2s ease;
+  mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 30%, black 70%, transparent 100%);
+}
+li:hover {
+  background-color: rgba(255, 0, 0, 0.2);
+}
+#onepone:hover {
+  color: var(--primary-color);
+}
+#onepone:active{
+  color: #96aff2;
+  transition: var(--primary-transition);
+}
+#oneptwo:hover {
+  color: var(--primary-color);
+}
+#oneptwo:active{
+  color: #96aff2;
+  transition: var(--primary-transition);
+}
+#onepthree:hover {
+  color: var(--primary-color);
+}
+#onepthree:active{
+  color: #96aff2;
+  transition: var(--primary-transition);
+}
+#onepfour:hover {
+  color: var(--primary-color);
+}
+#onepfour:active{
+  color: #96aff2;
+  transition: var(--primary-transition);
+}
+#onepone, #oneptwo, #onepthree, #onepfour {
+  transition: color 0.2s ease-in-out;
+}
+h3, p, h4, table, li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+h3, h4 {
+  display: inline;
+}
+table {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+footer {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  justify-content: space-between;
+}
+#contact {
+  display: flex;
+  width: auto;
+  justify-content: center;
+  text-shadow: 0px 2px 4px #fff;
+}
+#bio {
+  text-shadow: 0px 2px 4px #fff;
+}
+.TCE {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#Create {
+  color: cyan;
+  transition: color 0.1s ease-in;
+  text-decoration: none;
+}
+#Create:hover {
+  color: yellow;
+}
+#Create:active {
+  color: red;
+}
+#Intel {
+  color: cyan;
+  transition: color 0.1s ease-in;
+  text-decoration: none;
+}
+#Intel:hover {
+  color: yellow;
+}
+#Intel:active {
+  color: red;
+}
+#GDet {
+  color: cyan;
+  transition: color 0.1s ease-in;
+  text-decoration: none;
+}
+#GDet:hover {
+  color: yellow;
+}
+#GDet:active {
+  color: red;
+}
+
+ #link-preview-card {
+      position: fixed;
+      width: 320px;
+      height: 200px;
+      border: 1.5px solid black;
+      border-radius: 8px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      background: #fff;
+      overflow: hidden;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 1000;
+    }
+    #link-preview-card.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    #link-preview-card iframe {
+      width: 1280px;
+      height: 800px;
+      border: none;
+      transform: scale(0.25);
+      transform-origin: 0 0;
+    }
+#link-preview-card2 {
+      position: fixed;
+      width: 320px;
+      height: 200px;
+      border: 1.5px solid black;
+      border-radius: 8px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      background: #fff;
+      overflow: hidden;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 1000;
+    }
+    #link-preview-card2.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    #link-preview-card2 iframe {
+      width: 1280px;
+      height: 800px;
+      border: none;
+      transform: scale(0.25);
+      transform-origin: 0 0;
+    }
+
+@media (min-width: 320px) {
+  h1{
+    font-size: 20px;
+  }
+  h3, #contact{
+    font-size: 20px;
+  }
+  p{
+    font-size: 10px;
+  }
+  li{
+    font-size: 12.5px;
+  }
+  table{
+    font-size: 15px;
+    height: 200px;
+    width: 325px;
+    padding: 20px 20px;
+  }
+  h4, .TCE{
+    font-size: 11px;
+  }
+}
+@media (min-width: 375px) {
+  h1{
+    font-size: 35px;
+  }
+  h3, #contact{
+    font-size: 35px;
+  }
+  p{
+    font-size: 18px;
+  }
+  li{
+    font-size: 22px;
+  }
+  table{
+    font-size: 19px;
+    height: 280px;
+    width: 380px;
+    padding: 40px 40px;
+  }
+  h4, .TCE{
+    font-size: 18px;
+  }
+}
+@media (min-width: 425px) {
+  h1{
+    font-size: 50px;
+  }
+   h3, #contact{
+    font-size: 50px;
+  }
+  p{
+    font-size: 25px;
+  }
+  li{
+    font-size: 30px;
+  }
+  table{
+    font-size: 25px;
+    height: 380px;
+    width: 480px;
+    padding: 30px 30px;
+  }
+  h4, .TCE{
+    font-size: 26px;
+  }
+}
+@media (min-width: 610px) {
+  h1{
+    font-size: 60px;
+  }
+  h3, #contact{
+    font-size: 60px;
+  }
+  p{
+    font-size: 25px;
+  }
+  li{
+    font-size: 30px;
+  }
+  table{
+    font-size: 28px;
+    height: 400px;
+    width: 500px;
+    padding: 33px 33px;
+  }
+  h4, .TCE{
+    font-size: 26px;
+  }
+}
+@media (min-width: 768px) {
+  h1{
+    font-size: 70px;
+  }
+  h3, #contact{
+    font-size: 70px;
+  }
+  p{
+    font-size: 25px;
+  }
+  li{
+    font-size: 30px;
+  }
+  table{
+    font-size: 32px;
+    height: 440px;
+    width: 540px;
+    padding: 37px 37px;
+  }
+  h4, .TCE{
+    font-size: 26px;
+  }
+}
+@media (min-width: 1024px) {
+  h1{
+    font-size: 90px;
+  }
+  h3, #contact{
+    font-size: 95px;
+  }
+  p{
+    font-size: 30px;
+  }
+  li{
+    font-size: 35px;
+  }
+  table{
+    font-size: 35px;
+    height: 50px;
+    width: 450px;
+    padding: 250px 290px;
+    margin: 20px 25px;
+  }
+  h4, .TCE{
+    font-size: 30px;
+  }
+}
